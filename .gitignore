@@ -1,9 +1,19 @@
+# 编译产物
+*.o
+*.a
 bin/
 build/
-*.o
-*.d
-*.swp
-*.swo
-*~
+
+# 配置文件（可选）
+# config/gateway.ini
+
+# 日志文件
+*.log
+
+# IDE 文件
 .vscode/
 .idea/
+
+# 系统文件
+.DS_Store
+*~
